@@ -407,3 +407,20 @@ func BenchmarkSentParallel(b *testing.B) {
 		}
 	})
 }
+
+// A program that reads the memory in its own way keeps it when its limit ends.
+func TestLimitGoesBackToTheSource(t *testing.T) {
+	p := NewPool(func() (uint64, bool) { return 40 << 20, true })
+	p.Check()
+	before := p.Room()
+	p.SetLimit(30<<20, func() (uint64, uint64) { return 6 << 20, 6 << 20 })
+	p.Check()
+	if p.Room() == before {
+		t.Fatal("the limit is not used")
+	}
+	p.SetLimit(0, nil)
+	p.Check()
+	if p.Room() != before {
+		t.Fatalf("room for %d after the limit, %d before", p.Room(), before)
+	}
+}

@@ -29,6 +29,8 @@ size.Rest()                        // nothing to send for a while
 Linux and Android are read by themselves, containers too. Elsewhere, or with a limit of your own, call
 `dynbuf.Shared.SetLimit` or `SetSource`; without them there is no limit but 64 MB for all buffers.
 
+    go get github.com/hiddify/dynbuf
+
 ## Measured
 
 VLESS + XHTTP + TLS through the Hiddify core, on Linux with the memory limit of an iPhone (43 MB) or a small

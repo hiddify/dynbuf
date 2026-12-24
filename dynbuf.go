@@ -71,6 +71,7 @@ var SmallDevice = sync.OnceValue(func() bool {
 // Pool is what the buffers of many connections may hold together.
 type Pool struct {
 	source  atomic.Pointer[func() (free, spare uint64, known bool)]
+	system  atomic.Pointer[func() (free, spare uint64, known bool)] // what SetSource set
 	used    atomic.Int64
 	granted atomic.Int64 // of used, what Add took
 	room    atomic.Int64
@@ -93,13 +94,13 @@ func NewPool(source func() (free uint64, known bool)) *Pool {
 
 // SetLimit is for a process with a memory limit of its own: read tells how much of it is free, and how
 // much of that is to spare, where the process needs some for more than buffers. The buffers may have a
-// third of the limit there, when that leaves enough to the rest. A limit of zero goes back to the
-// system's memory.
+// third of the limit there, when that leaves enough to the rest. A limit of zero goes back to what
+// SetSource set, or the system's memory.
 func (p *Pool) SetLimit(limit uint64, read func() (free, spare uint64)) {
 	if limit == 0 {
 		p.sure.Store(0)
 		p.tightAt.Store(tight)
-		p.SetSource(nil)
+		p.setSource(*p.system.Load())
 		return
 	}
 	p.sure.Store(int64(min(limit/3, most)))
@@ -107,12 +108,14 @@ func (p *Pool) SetLimit(limit uint64, read func() (free, spare uint64)) {
 	p.setSource(func() (uint64, uint64, bool) { free, spare := read(); return free, spare, true })
 }
 
-// SetSource changes where the free memory is read. Nil is the system's.
+// SetSource changes where the free memory is read. Nil is the system's. It ends a limit too.
 func (p *Pool) SetSource(source func() (free uint64, known bool)) {
 	if source == nil {
 		source = systemMemory
 	}
-	p.setSource(func() (uint64, uint64, bool) { free, known := source(); return free, free, known })
+	system := func() (uint64, uint64, bool) { free, known := source(); return free, free, known }
+	p.system.Store(&system)
+	p.setSource(system)
 }
 
 func (p *Pool) setSource(source func() (free, spare uint64, known bool)) {
