@@ -87,7 +87,6 @@ type Pool struct {
 func NewPool(source func() (free uint64, known bool)) *Pool {
 	p := &Pool{}
 	p.room.Store(most)
-	p.tightAt.Store(tight)
 	p.SetSource(source)
 	return p
 }
@@ -98,8 +97,7 @@ func NewPool(source func() (free uint64, known bool)) *Pool {
 // SetSource set, or the system's memory.
 func (p *Pool) SetLimit(limit uint64, read func() (free, spare uint64)) {
 	if limit == 0 {
-		p.sure.Store(0)
-		p.tightAt.Store(tight)
+		p.noLimit()
 		p.setSource(*p.system.Load())
 		return
 	}
@@ -115,7 +113,13 @@ func (p *Pool) SetSource(source func() (free uint64, known bool)) {
 	}
 	system := func() (uint64, uint64, bool) { free, known := source(); return free, free, known }
 	p.system.Store(&system)
+	p.noLimit()
 	p.setSource(system)
+}
+
+func (p *Pool) noLimit() {
+	p.sure.Store(0)
+	p.tightAt.Store(tight)
 }
 
 func (p *Pool) setSource(source func() (free, spare uint64, known bool)) {

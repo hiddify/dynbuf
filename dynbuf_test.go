@@ -424,3 +424,17 @@ func TestLimitGoesBackToTheSource(t *testing.T) {
 		t.Fatalf("room for %d after the limit, %d before", p.Room(), before)
 	}
 }
+
+// A new source ends a limit wholly: the pool is that of the memory alone.
+func TestSetSourceEndsALimit(t *testing.T) {
+	source := func() (uint64, bool) { return 16 << 20, true }
+	p := NewPool(source)
+	p.SetLimit(300<<20, func() (uint64, uint64) { return 200 << 20, 200 << 20 })
+	p.Check()
+	p.SetSource(source)
+	p.Check()
+	fresh := NewPool(source)
+	fresh.Check()
+	require.Equal(t, fresh.Room(), p.Room())
+	require.Equal(t, fresh.Lasting(), p.Lasting())
+}
