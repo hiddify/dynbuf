@@ -24,11 +24,12 @@ class Results:
     def broken(self, case, buffer): return statistics.median(self.of(case, buffer, 'broken_connections'))
 
 
-def chart(name, title, notes, groups, buffers, value, relative=False, mark=None):
+def chart(name, title, notes, groups, buffers, value, relative=False, mark=None, colors=(0, 1, 2)):
     """groups: [(heading, limit, [(case, what, more)])]; one bar for each buffer."""
     left, right, bar, gap = 250, 800, 13, 2
     band = len(buffers) * (bar + gap) + 18
     for mode, t in THEMES.items():
+        t = dict(t, c=[t['c'][i] for i in colors])
         o, y = [], 26
         def text(x, y, s, size=13, color='text', extra=''):
             o.append(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{t[color]}" {extra}>{escape(s)}</text>')
@@ -105,6 +106,14 @@ ALL = [('iPhone VPN: the process may use 43 MB', 43, [
 SHOWN = [(h, l, [c for c in cases if c[0][1] == N and c[1] != '10 uploads']) for h, l, cases in ALL]
 broke = lambda case, b: 'connections broke' if xhttp.broken(case, b) else ''
 
+protocols = Results('protocols.csv')
+PROTOCOLS = [('hy2plain', 'Hysteria2', ''), ('hy2', 'Hysteria2', 'with Chrome\'s QUIC fingerprint'), ('tuic', 'TUIC', ''),
+             ('xhttp3', 'XHTTP', 'over HTTP/3'), ('yamux', 'yamux', 'in VLESS'), ('wireguard', 'WireGuard', '')]
+CHANGE = [('before', 'Before'), ('after', 'After')]
+PAUSED = [(h, l, [((dev, N, p + ':up0-down10-stall15'), a, b) for p, a, b in PROTOCOLS])
+          for h, l, dev in (('iPhone VPN: the process may use 43 MB', 43, P), ('Small router: the process may use 36 MB', 36, R))]
+broke2 = lambda case, b: 'connections broke' if max(protocols.of(case, b, 'broken_connections')) else ''
+
 if __name__ == '__main__':
     chart('speed', 'Speed: longer is better',
           ['All connections together, in Mbit/s. In each group the longest bar is the fastest of the three,',
@@ -116,3 +125,11 @@ if __name__ == '__main__':
           SHOWN, BUFFERS, xhttp.memory, mark=broke)
     print('### Speed'); table(ALL, BUFFERS, xhttp.speed, lambda v, *_: f'{v:,.0f}', 'Mbit/s, higher is better')
     print('\n### Memory'); table(ALL, BUFFERS, xhttp.memory, lambda v, c, b: f'{v:.0f}' + (f' ({xhttp.broken(c, b):.0f} broken)' if xhttp.broken(c, b) else ''), 'MB, lower is better')
+    chart('protocols-speed', 'Speed of 10 downloads while 15 other apps are paused: longer is better',
+          ['The 10 running downloads together, in Mbit/s. Compare the two bars of one protocol,', 'not one protocol with another.'],
+          PAUSED, CHANGE, protocols.speed, relative=True, mark=broke2, colors=(0, 2))
+    chart('protocols-memory', 'Peak memory of the same runs: shorter is better',
+          ['The most memory the process held at any moment, in MB. Past the dashed line', 'iOS or the router would end it, so connections are closed to save it.'],
+          PAUSED, CHANGE, protocols.memory, mark=broke2, colors=(0, 2))
+    both = lambda v, c, b: f'{v:,.0f} / {protocols.memory(c, b):.0f} MB' + (' (broke)' if broke2(c, b) else '')
+    print('\n### Protocols'); table(PAUSED, CHANGE, protocols.speed, both, 'Mbit/s / peak memory')

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 766" width="800" height="766" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,DejaVu Sans,Helvetica,Arial,sans-serif" role="img" aria-label="Speed of 10 downloads while 15 other apps are paused: longer is better"><text x="0.0" y="26.0" font-size="17" fill="#f0f6fc" font-weight="600">Speed of 10 downloads while 15 other apps are paused: longer is better</text>
+<text x="0.0" y="45.0" font-size="13" fill="#9198a1" >The 10 running downloads together, in Mbit/s. Compare the two bars of one protocol,</text>
+<text x="0.0" y="64.0" font-size="13" fill="#9198a1" >not one protocol with another.</text>
+<rect x="0" y="82" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="18.0" y="92.0" font-size="13" fill="#f0f6fc" >Before</text>
+<rect x="85.6" y="82" width="12" height="12" rx="3" fill="#00a888"/>
+<text x="103.6" y="92.0" font-size="13" fill="#f0f6fc" >After</text>
+<text x="0.0" y="132.0" font-size="13" fill="#f0f6fc" font-weight="600">iPhone VPN: the process may use 43 MB</text>
+<text x="0.0" y="161.0" font-size="13" fill="#f0f6fc" >Hysteria2</text>
+<text x="0.0" y="178.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,146h4.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-4.4z" fill="#338ced"/>
+<text x="265.4" y="157.0" font-size="12" fill="#f0f6fc" >10</text>
+<text x="288.4" y="157.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,161h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="172.0" font-size="12" fill="#f0f6fc" >469</text>
+<text x="0.0" y="209.0" font-size="13" fill="#f0f6fc" >Hysteria2</text>
+<text x="0.0" y="226.0" font-size="12" fill="#9198a1" >with Chrome&#x27;s QUIC fingerprint</text>
+<path d="M250,194h1.5a1.5,1.5 0 0 1 1.5,1.5v10.0a1.5,1.5 0 0 1 -1.5,1.5h-1.5z" fill="#338ced"/>
+<text x="260.0" y="205.0" font-size="12" fill="#f0f6fc" >5</text>
+<text x="275.5" y="205.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,209h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="220.0" font-size="12" fill="#f0f6fc" >613</text>
+<text x="0.0" y="257.0" font-size="13" fill="#f0f6fc" >TUIC</text>
+<text x="0.0" y="274.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,242h1.5a1.5,1.5 0 0 1 1.5,1.5v10.0a1.5,1.5 0 0 1 -1.5,1.5h-1.5z" fill="#338ced"/>
+<text x="260.0" y="253.0" font-size="12" fill="#f0f6fc" >0</text>
+<path d="M250,257h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="268.0" font-size="12" fill="#f0f6fc" >434</text>
+<text x="0.0" y="305.0" font-size="13" fill="#f0f6fc" >XHTTP</text>
+<text x="0.0" y="322.0" font-size="12" fill="#9198a1" >over HTTP/3</text>
+<path d="M250,290h74.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-74.9z" fill="#338ced"/>
+<text x="335.9" y="301.0" font-size="12" fill="#f0f6fc" >105</text>
+<text x="366.4" y="301.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,305h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="316.0" font-size="12" fill="#f0f6fc" >503</text>
+<text x="0.0" y="353.0" font-size="13" fill="#f0f6fc" >yamux</text>
+<text x="0.0" y="370.0" font-size="12" fill="#9198a1" >in VLESS</text>
+<path d="M250,338h133.3a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-133.3z" fill="#338ced"/>
+<text x="394.3" y="349.0" font-size="12" fill="#f0f6fc" >128</text>
+<path d="M250,353h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="364.0" font-size="12" fill="#f0f6fc" >353</text>
+<text x="0.0" y="401.0" font-size="13" fill="#f0f6fc" >WireGuard</text>
+<text x="0.0" y="418.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,386h166.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-166.0z" fill="#338ced"/>
+<text x="427.0" y="397.0" font-size="12" fill="#f0f6fc" >120</text>
+<path d="M250,401h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="412.0" font-size="12" fill="#f0f6fc" >267</text>
+<path d="M249.5,142V422" stroke="#3d444d"/>
+<text x="0.0" y="460.0" font-size="13" fill="#f0f6fc" font-weight="600">Small router: the process may use 36 MB</text>
+<text x="0.0" y="489.0" font-size="13" fill="#f0f6fc" >Hysteria2</text>
+<text x="0.0" y="506.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,474h22.7a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-22.7z" fill="#338ced"/>
+<text x="283.7" y="485.0" font-size="12" fill="#f0f6fc" >14</text>
+<text x="306.7" y="485.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,489h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="500.0" font-size="12" fill="#f0f6fc" >205</text>
+<text x="0.0" y="537.0" font-size="13" fill="#f0f6fc" >Hysteria2</text>
+<text x="0.0" y="554.0" font-size="12" fill="#9198a1" >with Chrome&#x27;s QUIC fingerprint</text>
+<path d="M250,522h22.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-22.0z" fill="#338ced"/>
+<text x="283.0" y="533.0" font-size="12" fill="#f0f6fc" >19</text>
+<text x="306.0" y="533.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,537h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="548.0" font-size="12" fill="#f0f6fc" >285</text>
+<text x="0.0" y="585.0" font-size="13" fill="#f0f6fc" >TUIC</text>
+<text x="0.0" y="602.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,570h18.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-18.4z" fill="#338ced"/>
+<text x="279.4" y="581.0" font-size="12" fill="#f0f6fc" >14</text>
+<text x="302.4" y="581.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,585h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="596.0" font-size="12" fill="#f0f6fc" >230</text>
+<text x="0.0" y="633.0" font-size="13" fill="#f0f6fc" >XHTTP</text>
+<text x="0.0" y="650.0" font-size="12" fill="#9198a1" >over HTTP/3</text>
+<path d="M250,618h181.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-181.5z" fill="#338ced"/>
+<text x="442.5" y="629.0" font-size="12" fill="#f0f6fc" >109</text>
+<text x="473.0" y="629.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,633h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="644.0" font-size="12" fill="#f0f6fc" >224</text>
+<text x="0.0" y="681.0" font-size="13" fill="#f0f6fc" >yamux</text>
+<text x="0.0" y="698.0" font-size="12" fill="#9198a1" >in VLESS</text>
+<path d="M250,666h373.2a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-373.2z" fill="#338ced"/>
+<text x="634.2" y="677.0" font-size="12" fill="#f0f6fc" >126</text>
+<path d="M250,681h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="692.0" font-size="12" fill="#f0f6fc" >127</text>
+<text x="0.0" y="729.0" font-size="13" fill="#f0f6fc" >WireGuard</text>
+<text x="0.0" y="746.0" font-size="12" fill="#9198a1" ></text>
+<path d="M250,714h303.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-303.9z" fill="#338ced"/>
+<text x="564.9" y="725.0" font-size="12" fill="#f0f6fc" >158</text>
+<path d="M250,729h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00a888"/>
+<text x="637.0" y="740.0" font-size="12" fill="#f0f6fc" >195</text>
+<path d="M249.5,470V750" stroke="#3d444d"/></svg>

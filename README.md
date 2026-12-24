@@ -123,6 +123,56 @@ and prints the tables again.
 
 </details>
 
+## In other protocols: before and after
+
+Ten downloads run while 15 other apps opened a download and stopped reading, like paused videos.
+
+- **Before**: Hiddify with receive windows that do not look at the memory. The data of the paused apps fills the
+  connection or the memory, and the running downloads stop.
+- **After**: the windows share dynbuf's memory pool, and the related bugs we found on the way are fixed. An ended
+  stream frees its data at once, small packets no longer keep a large buffer, and when the memory runs short,
+  paused downloads are closed so that the others go on.
+
+So this shows the whole change in Hiddify, not dynbuf alone.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmark/protocols-speed-dark.svg">
+  <img src="benchmark/protocols-speed-light.svg" alt="Speed before and after; all numbers are in the table below">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="benchmark/protocols-memory-dark.svg">
+  <img src="benchmark/protocols-memory-light.svg" alt="Peak memory before and after; all numbers are in the table below">
+</picture>
+
+Hysteria2 with Chrome's fingerprint still passes the limit of the router by 1 MB, as Chrome promises the server a
+large window at the start. yamux stays as it was on a small router. Uploads of Hysteria2 and TUIC are not changed.
+
+<details>
+<summary><b>All numbers</b></summary>
+
+Speed of the ten downloads together, the middle of two runs (WireGuard: three), and the highest memory of all
+runs. "Broke": connections were closed because the memory ran out.
+
+| Mbit/s / peak memory | Before | After |
+|---|---:|---:|
+| Hysteria2 | 10 / 54 MB (broke) | 469 / 39 MB |
+| Hysteria2, with Chrome's QUIC fingerprint | 5 / 46 MB (broke) | 613 / 38 MB |
+| TUIC | 0 / 36 MB | 434 / 38 MB |
+| XHTTP, over HTTP/3 | 105 / 84 MB (broke) | 503 / 37 MB |
+| yamux, in VLESS | 128 / 30 MB | 353 / 40 MB |
+| WireGuard | 120 / 63 MB | 267 / 35 MB |
+| Router: Hysteria2 | 14 / 56 MB (broke) | 205 / 24 MB |
+| Router: Hysteria2, with Chrome's QUIC fingerprint | 19 / 61 MB (broke) | 285 / 37 MB |
+| Router: TUIC | 14 / 46 MB (broke) | 230 / 25 MB |
+| Router: XHTTP, over HTTP/3 | 109 / 77 MB (broke) | 224 / 24 MB |
+| Router: yamux, in VLESS | 126 / 25 MB | 127 / 25 MB |
+| Router: WireGuard | 158 / 74 MB | 195 / 25 MB |
+
+Raw results: [benchmark/protocols.csv](benchmark/protocols.csv), with single downloads, uploads and slow lines too.
+
+</details>
+
 ## License
 
 [MPL-2.0](LICENSE). Any program may use it; changes to these files must be published under the same licence.
