@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 631" width="800" height="631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,DejaVu Sans,Helvetica,Arial,sans-serif" role="img" aria-label="Peak memory: shorter is better"><text x="0.0" y="26.0" font-size="17" fill="#f0f6fc" font-weight="600">Peak memory: shorter is better</text>
+<text x="0.0" y="45.0" font-size="13" fill="#9198a1" >The most memory the process held at any moment, in MB. Past the dashed line</text>
+<text x="0.0" y="64.0" font-size="13" fill="#9198a1" >iOS or the router would end it, so connections are closed to save it.</text>
+<rect x="0" y="82" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="18.0" y="92.0" font-size="13" fill="#f0f6fc" >Fixed 1 MB</text>
+<rect x="116.0" y="82" width="12" height="12" rx="3" fill="#e76624"/>
+<text x="134.0" y="92.0" font-size="13" fill="#f0f6fc" >Fixed 256 KB</text>
+<rect x="247.2" y="82" width="12" height="12" rx="3" fill="#00a888"/>
+<text x="265.2" y="92.0" font-size="13" fill="#f0f6fc" >dynbuf</text>
+<text x="0.0" y="132.0" font-size="13" fill="#f0f6fc" font-weight="600">iPhone VPN: the process may use 43 MB</text>
+<text x="0.0" y="161.0" font-size="13" fill="#f0f6fc" >1 download</text>
+<text x="0.0" y="178.0" font-size="12" fill="#9198a1" >nothing else running</text>
+<path d="M250,146h45.7a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-45.7z" fill="#338ced"/>
+<text x="306.7" y="157.0" font-size="12" fill="#f0f6fc" >14</text>
+<path d="M250,161h43.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-43.9z" fill="#e76624"/>
+<text x="304.9" y="172.0" font-size="12" fill="#f0f6fc" >13</text>
+<path d="M250,176h54.6a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-54.6z" fill="#00a888"/>
+<text x="315.6" y="187.0" font-size="12" fill="#f0f6fc" >16</text>
+<text x="0.0" y="224.0" font-size="13" fill="#f0f6fc" >20 downloads</text>
+<text x="0.0" y="241.0" font-size="12" fill="#9198a1" >all at full speed</text>
+<path d="M250,209h97.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-97.9z" fill="#338ced"/>
+<text x="358.9" y="220.0" font-size="12" fill="#f0f6fc" >28</text>
+<path d="M250,224h65.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-65.4z" fill="#e76624"/>
+<text x="326.4" y="235.0" font-size="12" fill="#f0f6fc" >19</text>
+<path d="M250,239h81.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-81.4z" fill="#00a888"/>
+<text x="342.4" y="250.0" font-size="12" fill="#f0f6fc" >24</text>
+<text x="0.0" y="287.0" font-size="13" fill="#f0f6fc" >10 downloads, 15 paused</text>
+<text x="0.0" y="304.0" font-size="12" fill="#9198a1" >the paused ones read nothing</text>
+<path d="M250,272h124.7a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-124.7z" fill="#338ced"/>
+<text x="410.7" y="283.0" font-size="12" fill="#f0f6fc" >36</text>
+<path d="M250,287h77.1a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-77.1z" fill="#e76624"/>
+<text x="338.1" y="298.0" font-size="12" fill="#f0f6fc" >23</text>
+<path d="M250,302h102.2a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-102.2z" fill="#00a888"/>
+<text x="363.2" y="313.0" font-size="12" fill="#f0f6fc" >30</text>
+<text x="0.0" y="350.0" font-size="13" fill="#f0f6fc" >50 uploads</text>
+<text x="0.0" y="367.0" font-size="12" fill="#9198a1" >all at full speed</text>
+<path d="M250,335h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#338ced"/>
+<text x="637.0" y="346.0" font-size="12" fill="#f0f6fc" >106</text>
+<text x="667.5" y="346.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,350h166.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-166.9z" fill="#e76624"/>
+<text x="427.9" y="361.0" font-size="12" fill="#f0f6fc" >48</text>
+<text x="450.9" y="361.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,365h133.3a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-133.3z" fill="#00a888"/>
+<text x="410.7" y="376.0" font-size="12" fill="#f0f6fc" >38</text>
+<text x="0.0" y="413.0" font-size="13" fill="#f0f6fc" >38 mixed downloads</text>
+<text x="0.0" y="430.0" font-size="12" fill="#9198a1" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,398h182.2a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-182.2z" fill="#338ced"/>
+<text x="443.2" y="409.0" font-size="12" fill="#f0f6fc" >52</text>
+<text x="466.2" y="409.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,413h93.2a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-93.2z" fill="#e76624"/>
+<text x="354.2" y="424.0" font-size="12" fill="#f0f6fc" >27</text>
+<path d="M250,428h122.9a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-122.9z" fill="#00a888"/>
+<text x="383.9" y="439.0" font-size="12" fill="#f0f6fc" >36</text>
+<text x="0.0" y="476.0" font-size="13" fill="#f0f6fc" >38 mixed uploads</text>
+<text x="0.0" y="493.0" font-size="12" fill="#9198a1" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,461h133.6a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-133.6z" fill="#338ced"/>
+<text x="410.7" y="472.0" font-size="12" fill="#f0f6fc" >38</text>
+<path d="M250,476h115.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-115.0z" fill="#e76624"/>
+<text x="376.0" y="487.0" font-size="12" fill="#f0f6fc" >33</text>
+<path d="M250,491h129.7a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-129.7z" fill="#00a888"/>
+<text x="410.7" y="502.0" font-size="12" fill="#f0f6fc" >37</text>
+<path d="M249.5,142V512" stroke="#3d444d"/>
+<path d="M403.7,142V512" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="409.7" y="138.0" font-size="12" fill="#9198a1" >limit 43 MB</text>
+<text x="0.0" y="550.0" font-size="13" fill="#f0f6fc" font-weight="600">Small router: the process may use 36 MB</text>
+<text x="0.0" y="579.0" font-size="13" fill="#f0f6fc" >38 mixed, both ways</text>
+<text x="0.0" y="596.0" font-size="12" fill="#9198a1" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,564h145.8a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-145.8z" fill="#338ced"/>
+<text x="406.8" y="575.0" font-size="12" fill="#f0f6fc" >42</text>
+<text x="429.8" y="575.0" font-size="12" fill="#9198a1" >connections broke</text>
+<path d="M250,579h87.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-87.5z" fill="#e76624"/>
+<text x="348.5" y="590.0" font-size="12" fill="#f0f6fc" >26</text>
+<path d="M250,594h85.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-85.0z" fill="#00a888"/>
+<text x="346.0" y="605.0" font-size="12" fill="#f0f6fc" >25</text>
+<path d="M249.5,560V615" stroke="#3d444d"/>
+<path d="M378.7,560V615" stroke="#9198a1" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="384.7" y="556.0" font-size="12" fill="#9198a1" >limit 36 MB</text></svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 631" width="800" height="631" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,DejaVu Sans,Helvetica,Arial,sans-serif" role="img" aria-label="Speed: longer is better"><text x="0.0" y="26.0" font-size="17" fill="#1f2328" font-weight="600">Speed: longer is better</text>
+<text x="0.0" y="45.0" font-size="13" fill="#59636e" >All connections together, in Mbit/s. In each group the longest bar is the fastest of the three,</text>
+<text x="0.0" y="64.0" font-size="13" fill="#59636e" >so compare bars within a group, not between groups.</text>
+<rect x="0" y="82" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="18.0" y="92.0" font-size="13" fill="#1f2328" >Fixed 1 MB</text>
+<rect x="116.0" y="82" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="134.0" y="92.0" font-size="13" fill="#1f2328" >Fixed 256 KB</text>
+<rect x="247.2" y="82" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="265.2" y="92.0" font-size="13" fill="#1f2328" >dynbuf</text>
+<text x="0.0" y="132.0" font-size="13" fill="#1f2328" font-weight="600">iPhone VPN: the process may use 43 MB</text>
+<text x="0.0" y="161.0" font-size="13" fill="#1f2328" >1 download</text>
+<text x="0.0" y="178.0" font-size="12" fill="#59636e" >nothing else running</text>
+<path d="M250,146h76.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-76.4z" fill="#257de0"/>
+<text x="337.4" y="157.0" font-size="12" fill="#1f2328" >78</text>
+<path d="M250,161h16.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-16.5z" fill="#f47230"/>
+<text x="277.5" y="172.0" font-size="12" fill="#1f2328" >20</text>
+<path d="M250,176h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00b894"/>
+<text x="637.0" y="187.0" font-size="12" fill="#1f2328" >370</text>
+<text x="0.0" y="224.0" font-size="13" fill="#1f2328" >20 downloads</text>
+<text x="0.0" y="241.0" font-size="12" fill="#59636e" >all at full speed</text>
+<path d="M250,209h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#257de0"/>
+<text x="637.0" y="220.0" font-size="12" fill="#1f2328" >1,513</text>
+<path d="M250,224h95.6a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-95.6z" fill="#f47230"/>
+<text x="356.6" y="235.0" font-size="12" fill="#1f2328" >396</text>
+<path d="M250,239h351.6a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-351.6z" fill="#00b894"/>
+<text x="612.6" y="250.0" font-size="12" fill="#1f2328" >1,416</text>
+<text x="0.0" y="287.0" font-size="13" fill="#1f2328" >10 downloads, 15 paused</text>
+<text x="0.0" y="304.0" font-size="12" fill="#59636e" >the paused ones read nothing</text>
+<path d="M250,272h322.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-322.5z" fill="#257de0"/>
+<text x="583.5" y="283.0" font-size="12" fill="#1f2328" >749</text>
+<path d="M250,287h81.3a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-81.3z" fill="#f47230"/>
+<text x="342.3" y="298.0" font-size="12" fill="#1f2328" >196</text>
+<path d="M250,302h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00b894"/>
+<text x="637.0" y="313.0" font-size="12" fill="#1f2328" >872</text>
+<text x="0.0" y="350.0" font-size="13" fill="#1f2328" >50 uploads</text>
+<text x="0.0" y="367.0" font-size="12" fill="#59636e" >all at full speed</text>
+<path d="M250,335h270.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-270.4z" fill="#257de0"/>
+<text x="531.4" y="346.0" font-size="12" fill="#1f2328" >174</text>
+<text x="561.9" y="346.0" font-size="12" fill="#59636e" >connections broke</text>
+<path d="M250,350h292.6a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-292.6z" fill="#f47230"/>
+<text x="553.6" y="361.0" font-size="12" fill="#1f2328" >188</text>
+<text x="584.1" y="361.0" font-size="12" fill="#59636e" >connections broke</text>
+<path d="M250,365h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#00b894"/>
+<text x="637.0" y="376.0" font-size="12" fill="#1f2328" >241</text>
+<text x="0.0" y="413.0" font-size="13" fill="#1f2328" >38 mixed downloads</text>
+<text x="0.0" y="430.0" font-size="12" fill="#59636e" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,398h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#257de0"/>
+<text x="637.0" y="409.0" font-size="12" fill="#1f2328" >426</text>
+<text x="667.5" y="409.0" font-size="12" fill="#59636e" >connections broke</text>
+<path d="M250,413h189.7a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-189.7z" fill="#f47230"/>
+<text x="450.7" y="424.0" font-size="12" fill="#1f2328" >217</text>
+<path d="M250,428h347.4a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-347.4z" fill="#00b894"/>
+<text x="608.4" y="439.0" font-size="12" fill="#1f2328" >394</text>
+<text x="0.0" y="476.0" font-size="13" fill="#1f2328" >38 mixed uploads</text>
+<text x="0.0" y="493.0" font-size="12" fill="#59636e" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,461h368.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-368.5z" fill="#257de0"/>
+<text x="629.5" y="472.0" font-size="12" fill="#1f2328" >223</text>
+<path d="M250,476h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#f47230"/>
+<text x="637.0" y="487.0" font-size="12" fill="#1f2328" >228</text>
+<path d="M250,491h318.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-318.5z" fill="#00b894"/>
+<text x="579.5" y="502.0" font-size="12" fill="#1f2328" >193</text>
+<path d="M249.5,142V512" stroke="#d1d9e0"/>
+<text x="0.0" y="550.0" font-size="13" fill="#1f2328" font-weight="600">Small router: the process may use 36 MB</text>
+<text x="0.0" y="579.0" font-size="13" fill="#1f2328" >38 mixed, both ways</text>
+<text x="0.0" y="596.0" font-size="12" fill="#59636e" >10 kbit/s to 100 Mbit/s each</text>
+<path d="M250,564h376.0a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-376.0z" fill="#257de0"/>
+<text x="637.0" y="575.0" font-size="12" fill="#1f2328" >383</text>
+<text x="667.5" y="575.0" font-size="12" fill="#59636e" >connections broke</text>
+<path d="M250,579h258.8a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-258.8z" fill="#f47230"/>
+<text x="519.8" y="590.0" font-size="12" fill="#1f2328" >265</text>
+<path d="M250,594h259.5a4,4 0 0 1 4,4v5a4,4 0 0 1 -4,4h-259.5z" fill="#00b894"/>
+<text x="520.5" y="605.0" font-size="12" fill="#1f2328" >266</text>
+<path d="M249.5,560V615" stroke="#d1d9e0"/></svg>
